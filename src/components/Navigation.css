@@ -1,0 +1,38 @@
+.navigation {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.nav-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 0;
+}
+
+.nav-button {
+  padding: 15px 20px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #495057;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  min-width: 150px;
+  text-align: center;
+}
+
+.nav-button:hover {
+  background-color: #e9ecef;
+  color: #212529;
+}
+
+.nav-button.active {
+  background-color: white;
+  color: #0d6efd;
+  border-bottom: 3px solid #0d6efd;
+}
